@@ -1,0 +1,7 @@
+# Interpelacao do Gemini
+
+Modelo: gemini-3.5-flash-lite (faixa gratuita). Papel: interpelador.
+
+1. Invariante violada: a entrega da Muse no arquivo `prototipo/rodadas/analise-das-dez-melhorias.md:3` aponta apenas para um registro documental de ordem do dono, deixando sem nenhuma construção executável ou correção para os escapes E23, E24 e E25 exigidos no estado atual (`prototipo/biblioteca.py:175`, `prototipo/biblioteca.py:163`, `prototipo/biblioteca.py:169`, `prototipo/biblioteca.py:325` e `prototipo/biblioteca.py:334`). A prova é fraca porque o JSON emitido pela execução foca em metadados analíticos e descarta o código de remediação obrigatório. A reprodução executável deve falhar ao tentar instanciar a biblioteca com concorrência sem tratamento de bloqueio nas linhas citadas de `prototipo/biblioteca.py`.
+
+2. Invariante violada: o campo `o_que_ainda_nao_foi_conferido` em `prototipo/rodadas/analise-das-dez-melhorias.md` (conforme escopo atrelado no diff) atesta explicitamente que "o ciclo ainda nao analisou as dez; implantacao so depois do ataque", o que contradiz o mandato da tarefa `rodada-012-corrigir-e23-a-e25` declarada no estado. A evidência de que a Muse ignorou a correção dos escapes e submeteu uma análise abstrata reside na ausência de modificações em `prototipo/biblioteca.py` no diff associado a este empurrão. A reprodução deve injetar carga concorrente em `prototipo/biblioteca.py:175` para provar que a race condition persiste inalterada.

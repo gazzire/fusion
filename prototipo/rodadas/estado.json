@@ -1,0 +1,70 @@
+{
+ "avisos": [
+  "interligacao real aguardando: falta ANTHROPIC_API_KEY (credencial do Claude); preco do Claude nao declarado"
+ ],
+ "estado": "aguardando_ataque_claude",
+ "motivo_parada": "correcao dos escapes E23 a E25 entregue pela Muse: secao critica com trava fcntl.flock na biblioteca, disputas e diario, temporario de nome unico com OSError virando erro do modulo, leitura relendo o disco; aguarda o ataque do Claude. Deriva declarada: G4 do ataque 009 espera OSError cru de disputas._salvar e agora recebe ErroDisputa (regra 21); recalibragem e do Claude.",
+ "reapreciacoes": [
+  {
+   "escapes_confirmados": [
+    "E14",
+    "E15",
+    "E16"
+   ],
+   "limpa": false,
+   "natureza": "interpelacao do Gemini sobre construcao inalterada; nao conta como rodada",
+   "numero": 10
+  },
+  {
+   "escapes_confirmados": [
+    "E23",
+    "E24",
+    "E25"
+   ],
+   "limpa": false,
+   "natureza": "interpelacao do Gemini sobre construcao inalterada desde a rodada 012 (a Muse tomou o pacote e ainda nao entregou); nao conta como rodada",
+   "numero": 13
+  },
+  {
+   "escapes_confirmados": [
+    "E23",
+    "E24",
+    "E25"
+   ],
+   "limpa": false,
+   "natureza": "interpelacao do Gemini (texto reescrito em 85a15e4) sobre construcao inalterada desde a rodada 012; nao conta como rodada",
+   "numero": 14
+  },
+  {
+   "escapes_confirmados": [
+    "E23",
+    "E24",
+    "E25"
+   ],
+   "limpa": false,
+   "natureza": "interpelacao do Gemini (texto de 152345d, tres objecoes sobre a proposta do juiz sem repeticao) sobre construcao inalterada desde a rodada 012; nao conta como rodada",
+   "numero": 15
+  },
+  {
+   "escapes_confirmados": [
+    "E23",
+    "E24",
+    "E25"
+   ],
+   "limpa": false,
+   "natureza": "interpelacao do Gemini (texto de 9077397, duas objecoes sobre a analise das dez) sobre construcao inalterada desde a rodada 012; nao conta como rodada",
+   "numero": 16
+  }
+ ],
+ "rodadas": 12,
+ "rodadas_limpas_seguidas": 0,
+ "semente": "Criar todo o processo do FUSION e interligar todas as IAs",
+ "tarefa_muse": null,
+ "ultima_rodada": {
+  "conjunto_escondido": "limpo",
+  "escapes": 3,
+  "juiz": "OK",
+  "limpa": false,
+  "numero": 12
+ }
+}
